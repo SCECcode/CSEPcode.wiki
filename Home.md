@@ -13,7 +13,7 @@ the report formats to produce.
 The configuration file contains path to CSEP result directories,
 so the scripts must be run on a system that has a filesystem containing CSEP results.
 
-Comment lines are indicated pound (#) signs are commented out.
+Lines starting with a pound (#) signs are comments.
 
 <pre>
 #
