@@ -13,7 +13,55 @@ the report formats to produce.
 The configuration file contains path to CSEP result directories,
 so the scripts must be run on a system with CSEP result
 
-When run, it produces output reports. Two example output reports are:
+<pre>
+#
+# Configuration file for forecast_group.py script, used to
+# processes CSEP forecast test results
+#
+[CSEP_FG_REPORT]
+forecast_group_names = "one_day_models"
+model_names = "STEP,ETAS"
+test_names = "N"
+
+#
+# Define report period of interest
+# start_year,month,day
+# end_year,month,day
+#
+forecast_start_year = 2009
+forecast_start_month = 11
+forecast_start_day = 28
+forecast_end_year = 2009
+forecast_end_month = 11
+forecast_end_day = 30
+
+#
+# Define Report Types
+# Valid Report Types: "All,Success,Errors,Summary"
+#
+report_names = "Success,Summary"
+
+
+[STEP]
+step_ntest_result_file_path = "/Users/maechlin/PycharmProjects/CSEPcode/results"
+#step_ntest_result_file_path = "/home/csep/operations/SCEC-natural-laboratory/one-day-models/results"
+step_ntest_format_1_starttime = "2000-01-01"
+step_ntest_format_1_endtime = "2010-03-02"
+step_ntest_format_2_starttime = "2010-03-02"
+step_ntest_format_2_endtime = "2020-01-01"
+
+
+[ETAS]
+etas_ntest_result_file_path = "/Users/maechlin/PycharmProjects/CSEPcode/results"
+#etas_ntest_result_file_path = "/home/csep/operations/SCEC-natural-laboratory/one-day-models/results"
+etas_ntest_format_1_starttime = "2000-01-01"
+etas_ntest_format_1_endtime = "2010-03-02"
+etas_ntest_format_2_starttime = "2010-03-02"
+etas_ntest_format_2_endtime = "2020-01-01"
+</pre>
+
+
+The main program is called forecast_group.py. When it runs, it reads the cfg input file, and it produces output reports. Two example output reports are:
 
 <pre>
 
